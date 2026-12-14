@@ -1,5 +1,4 @@
 # Hey, I'm Sam! &nbsp;<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="40">
-
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
@@ -11,12 +10,12 @@
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
 
-Dev backend / full-stack em Florianópolis. Gosto de transformar ideia em projeto no ar.
+Backend / full-stack dev based in Florianópolis, Brazil. I like turning ideas into projects that actually ship.
 
-- 🔭 Atualmente trabalhando no [vagas-copilot](https://github.com/smkhb/vagas-copilot), um copiloto com IA pra busca de vagas dev
-- 🌱 Aprofundando em **DDD**, **Clean Architecture** e testes
-- 🤖 Explorando como encaixar IA em ferramentas do dia a dia sem exagero
-- 🧰 Curto construir **APIs**, **apps** e **automações**
-- 📚 Nas horas vagas gosto de ler, por isso construí o [adler-project](https://github.com/smkhb/adler-project)
-- 🧭 Kaizen: um pouco melhor a cada dia
-- 📫 Me encontra em [samb.fyi](https://samb.fyi) ou no [LinkedIn](https://www.linkedin.com/in/samuelbernardo)
+- 🔭 Currently working on [vagas-copilot](https://github.com/smkhb/vagas-copilot), an AI copilot for dev job hunting
+- 🌱 Diving deeper into **DDD**, **Clean Architecture** and testing
+- 🤖 Exploring how to fit AI into everyday tools without overdoing it
+- 🧰 I enjoy building **APIs**, **apps** and **automations**
+- 📚 I love reading in my free time, which is why I built [adler-project](https://github.com/smkhb/adler-project)
+- 🧭 Kaizen: a little better every day
+- 📫 Find me at [samb.fyi](https://samb.fyi/en) or on [LinkedIn](https://www.linkedin.com/in/samuelbernardo)
